@@ -7,11 +7,11 @@
 const REDES=[
   {nombre:'TikTok',url:'https://www.tiktok.com/@arqueologia_sonora',nota:'@arqueologia_sonora'},
   {nombre:'Instagram',url:'https://www.instagram.com/arqueologia.sonora/',nota:'@arqueologia.sonora'},
-  {nombre:'YouTube',url:'',nota:'Ver el canal'},
+  {nombre:'YouTube',url:'https://www.youtube.com/@arqueologia.sonora',nota:'@arqueologia.sonora'},
 ];
 
 const CAPAS=[
-{id:'001',artista:'Tricky',cancion:'Sex Drive',anio:1996,genero:'Trip-hop',tiktok:'7717748312673094935',
+{id:'001',artista:'Tricky',cancion:'Sex Drive',anio:1996,genero:'Trip-hop',tiktok:'7717748312673094935',youtube:'gdf6VCaC-KQ',
  instagram:'https://www.instagram.com/reel/DhGaBZ3IMcK/',
  hallazgo:'Hallazgo · 11/11/1996 · Island',
  fondo:'#120E14',texto:'#E9E1DA',acento:'#C23A60',secundario:'#4E6E78',
