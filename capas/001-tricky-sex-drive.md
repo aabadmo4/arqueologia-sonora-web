@@ -10,6 +10,7 @@ piel:
   acento: "#C23A60"
   secundario: "#4E6E78"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7717748312673094935
+youtube: https://www.youtube.com/shorts/gdf6VCaC-KQ
 instagram: https://www.instagram.com/reel/DhGaBZ3IMcK/
 fuentes:
   - texto: MTV News, reportaje sobre Tricky, 1997
