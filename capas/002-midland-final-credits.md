@@ -10,6 +10,7 @@ piel:
   acento: "#FF9E6B"
   secundario: "#5B63B7"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7717761945000004886
+youtube: https://www.youtube.com/shorts/jRGj5DaEEGo
 fuentes:
   - texto: "Attack Magazine, análisis de «Final Credits»"
     url: https://www.attackmagazine.com/technique/the-breakdown/midland-final-credits/
