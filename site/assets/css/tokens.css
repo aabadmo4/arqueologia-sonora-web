@@ -1,0 +1,18 @@
+/* Paleta y tipografías de la marca. Cada capa cambia su piel en capas.css (archivo generado). */
+
+:root {
+  color-scheme: dark;
+
+  --tierra: #15120f;
+  --hueso: #efe7d6;
+  --oxido: #c8492b;
+  --ambar: #e8a33d;
+
+  --cartel: "Anton", Impact, sans-serif;
+  --voz: "Instrument Serif", Georgia, serif;
+  --archivo: "Space Mono", ui-monospace, monospace;
+
+  --ancho: 1160px;
+  --margen: max(5vw, 18px);
+  --aire: clamp(44px, 7vw, 96px);
+}

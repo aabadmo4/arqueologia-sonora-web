@@ -1,0 +1,29 @@
+/* Tipografías de la marca, alojadas en local (licencia en ../fonts/OFL.txt). */
+
+@font-face {
+  font-family: "Anton";
+  font-display: swap;
+  src: url("../fonts/anton-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-display: swap;
+  src: url("../fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Mono";
+  font-display: swap;
+  src: url("../fonts/space-mono-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/space-mono-latin-700-normal.woff2") format("woff2");
+}

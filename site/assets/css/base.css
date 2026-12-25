@@ -1,0 +1,85 @@
+/* Elementos HTML, estructura general, accesibilidad y movimiento reducido. */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 52px; /* alto de la navegación fija */
+}
+body {
+  margin: 0;
+  background: var(--tierra);
+  color: var(--hueso);
+  font: 16px/1.6 var(--archivo);
+  overflow-x: clip;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 400;
+  text-wrap: balance;
+}
+h2,
+.titulo {
+  font: 400 clamp(38px, 7vw, 76px) / 1.04 var(--cartel);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+h3 {
+  margin-bottom: 10px;
+  font: 400 27px/1.15 var(--cartel);
+  letter-spacing: 0.01em;
+}
+p {
+  max-width: 68ch;
+  margin: 0 0 14px;
+}
+li {
+  margin-bottom: 8px;
+}
+footer {
+  padding: 36px max(var(--margen), (100% - var(--ancho)) / 2);
+  border-top: 2px solid var(--hueso);
+  font-size: 14px;
+}
+footer i {
+  font: italic 20px var(--voz);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ambar);
+  outline-offset: 3px;
+}
+h2:focus {
+  outline: 0; /* recibe el foco al cambiar de capa, no es un control */
+}
+.saltar {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 20;
+  padding: 10px 14px;
+  background: var(--hueso);
+  color: var(--tierra);
+}
+.saltar:focus {
+  top: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

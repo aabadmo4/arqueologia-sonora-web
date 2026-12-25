@@ -1,2 +1,6 @@
+.DS_Store
+node_modules/
+
+# Los vídeos se ven en TikTok o YouTube: aquí no se guardan.
 *.mp4
 *.mov

@@ -1,0 +1,49 @@
+/* Portadas para elegir capa. */
+
+.portadas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 32px 24px;
+}
+.portadas a {
+  display: block;
+  text-decoration: none;
+}
+.portadas a[aria-current] {
+  outline: 4px solid var(--tierra);
+  outline-offset: 6px;
+}
+.portadas img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.portadas b,
+.portadas span {
+  display: block;
+}
+.portadas b {
+  margin-top: 12px;
+  font: 400 25px/1.15 var(--cartel);
+}
+.portadas span {
+  font-size: 14px;
+}
+.portadas a:hover b {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 760px) {
+  .portadas {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 14px;
+  }
+  .portadas b {
+    font-size: 20px;
+  }
+  .portadas span {
+    font-size: 13px;
+  }
+}
