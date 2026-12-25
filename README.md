@@ -10,7 +10,7 @@ El único paso de build genera las capas desde archivos Markdown.
 ## Publicar una capa
 
 1. Copia `capas/_plantilla.md` como `capas/NNN-artista-cancion.md` y rellena la cabecera y la historia.
-   El vídeo es el enlace de TikTok o de YouTube, tal cual se copia.
+   El vídeo es el enlace de TikTok o de YouTube, tal cual se copia. Si están los dos, la web usa el de YouTube.
 2. Guarda la portada (720 × 1280) en `site/assets/img/capas/NNN.jpg`.
 3. Ejecuta `npm run build` y `npm test`, y haz commit. Al llegar a `main`, la web se publica sola.
 

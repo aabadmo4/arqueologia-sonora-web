@@ -23,8 +23,8 @@ const renderStep = (capa, text) => (capa ? `<a href="#capa-${capa.id}">${text}: 
 function renderCapa(capa, index, capas) {
   const isLast = index === capas.length - 1;
   const links = [
-    ["Ver en YouTube", capa.youtube?.url],
-    ["Ver en TikTok", capa.tiktok?.url],
+    // Cuando la capa sale en YouTube, su enlace sustituye al de TikTok.
+    capa.youtube ? ["Ver en YouTube", capa.youtube.url] : ["Ver en TikTok", capa.tiktok.url],
     ["Ver en Instagram", capa.instagram],
   ].filter(([, url]) => url);
 

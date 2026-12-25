@@ -87,6 +87,14 @@ describe("HTML generado", () => {
     assert.match(embedUrl({ ...first, youtube: { id: "abcDEF12345" } }), /^https:\/\/www\.youtube-nocookie\.com\/embed\/abcDEF12345\?/);
   });
 
+  test("el enlace de YouTube sustituye al de TikTok", () => {
+    const youtube = { id: "abcDEF12345", url: "https://www.youtube.com/shorts/abcDEF12345" };
+    assert.match(renderCapas([first]), />Ver en TikTok</);
+    const html = renderCapas([{ ...first, youtube }]);
+    assert.match(html, />Ver en YouTube</);
+    assert.doesNotMatch(html, /tiktok/i);
+  });
+
   test("avisa si index.html no tiene las marcas", () => {
     assert.throws(() => injectBetween("<main></main>", "capas", ""), /no encuentro las marcas/);
   });
