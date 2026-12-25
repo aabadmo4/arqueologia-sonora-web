@@ -11,10 +11,8 @@ piel:
   secundario: "#2F6F8F"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7718842599330647318
 fuentes:
-  - texto: Web oficial de The Starseeds
-    url: https://thestarseeds.net
-  - texto: "Imagen de la luna: Johann Mynhardt, CC0"
-    url: https://archive.org/details/moonlapse
+  - Web oficial de The Starseeds
+  - "Imagen de la luna: Johann Mynhardt, CC0"
 ---
 
 Hay discos que se apagan y casi treinta años después vuelven a sonar.

@@ -13,10 +13,9 @@ piel:
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/0000000000000000000
 # youtube: https://www.youtube.com/shorts/CODIGO
 # instagram: https://www.instagram.com/reel/CODIGO/
+# Solo el nombre de cada fuente. Los enlaces van en la documentación interna, no aquí: este repositorio es público.
 fuentes:
-  - texto: Medio, título, año
-    url: https://ejemplo.org
-  - texto: Una fuente sin enlace
+  - Medio, título, año
 ---
 
 Primer párrafo: el gancho.

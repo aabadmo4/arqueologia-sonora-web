@@ -11,16 +11,11 @@ piel:
   secundario: "#40C4AA"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7720713193386937622
 fuentes:
-  - texto: "Wikipedia, «Declare Independence»"
-    url: https://en.wikipedia.org/wiki/Declare_Independence
-  - texto: Voltaïc, videoclip de Michel Gondry y cómo se hizo
-    url: https://archive.org/details/vts-02-2_202601
-  - texto: "«Inside Björk», documental, 2003"
-    url: https://archive.org/details/insidebjork
-  - texto: Björk en la televisión islandesa, 1976
-    url: https://archive.org/details/bjorkreadsnativitystoryonruvtelevision1976
-  - texto: Björk habla de su tele
-    url: https://archive.org/details/bjorktalkingabouthertv
+  - "Wikipedia, «Declare Independence»"
+  - Voltaïc, videoclip de Michel Gondry y cómo se hizo
+  - "«Inside Björk», documental, 2003"
+  - Björk en la televisión islandesa, 1976
+  - Björk habla de su tele
 ---
 
 Esta canción enfadó a un gobierno entero.

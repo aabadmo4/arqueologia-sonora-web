@@ -13,14 +13,10 @@ tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7717748312673094935
 youtube: https://www.youtube.com/shorts/gdf6VCaC-KQ
 instagram: https://www.instagram.com/reel/DhGaBZ3IMcK/
 fuentes:
-  - texto: MTV News, reportaje sobre Tricky, 1997
-    url: https://archive.org/details/MTV-1-21-97-WOC
-  - texto: "«Makes Me Wanna Die», videoclip"
-    url: https://archive.org/details/amp-redux-122-126
-  - texto: "«Hell Is Round the Corner», videoclip, 1995"
-    url: https://archive.org/details/trickyvideo_201912
-  - texto: "«Black Steel», emisión de MTV"
-    url: https://archive.org/details/in-shot-20250607-134139057
+  - MTV News, reportaje sobre Tricky, 1997
+  - "«Makes Me Wanna Die», videoclip"
+  - "«Hell Is Round the Corner», videoclip, 1995"
+  - "«Black Steel», emisión de MTV"
 ---
 
 «Sex Drive» suena incómoda. Y esa era la idea.

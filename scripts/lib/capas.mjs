@@ -10,6 +10,7 @@ import { JSON_SCHEMA, load } from "js-yaml";
 const FILE_NAME = /^(\d{3})-[a-z0-9]+(?:-[a-z0-9]+)*\.md$/;
 const FRONT_MATTER = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/;
 const HEX_COLOR = /^#[0-9a-f]{6}$/i;
+const LINK = /https?:|www\.|\b[\w-]+\.(?:com|org|net|es|tv)\b/i;
 const SKIN_FIELDS = ["fondo", "texto", "acento", "secundario"];
 
 /** De cada enlace de vídeo solo se guarda el código: con él se forma la dirección del reproductor. */
@@ -48,8 +49,10 @@ function toSkin(skin, file) {
 function toSources(sources, file) {
   if (!Array.isArray(sources) || !sources.length) throw new Error(`${file}: «fuentes» tiene que ser una lista`);
   return sources.map((source, index) => {
-    required(source, ["texto"], file, `en la fuente n.º ${index + 1}`);
-    return { text: String(source.texto), url: toUrl(source.url, file, "url") };
+    if (typeof source !== "string" || !source.trim()) throw new Error(`${file}: la fuente n.º ${index + 1} tiene que ser un texto`);
+    // La web y su repositorio son públicos: los enlaces de las fuentes van en la documentación interna.
+    if (LINK.test(source)) throw new Error(`${file}: la fuente n.º ${index + 1} no puede llevar un enlace`);
+    return source.trim();
   });
 }
 

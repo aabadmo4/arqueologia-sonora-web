@@ -20,9 +20,8 @@ hallazgo: 11/11/1996 · Island
 piel: { fondo: "#120E14", texto: "#E9E1DA", acento: "#C23A60", secundario: "#4E6E78" }
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7717748312673094935
 fuentes:
-  - texto: MTV News
-    url: https://archive.org/details/x
-  - texto: Sin enlace
+  - MTV News, 1997
+  - "Portadas: Deezer"
 ---
 
 Primer
@@ -39,7 +38,7 @@ describe("lectura de una capa", () => {
     assert.equal(capa.artist, "Tricky");
     assert.equal(capa.tiktok.id, "7717748312673094935");
     assert.deepEqual(capa.story, ["Primer párrafo.", "Segundo <b>párrafo</b>."]);
-    assert.deepEqual(capa.sources[1], { text: "Sin enlace", url: undefined });
+    assert.deepEqual(capa.sources, ["MTV News, 1997", "Portadas: Deezer"]);
   });
 
   for (const field of ["artista", "cancion", "anio", "genero", "hallazgo"]) {
@@ -53,9 +52,15 @@ describe("lectura de una capa", () => {
     assert.throws(() => parseCapa(FILE, SOURCE.replace(/\/video\/\d+/, "")), /no parece el enlace de un vídeo/);
   });
 
+  test("las fuentes no pueden llevar enlaces", () => {
+    for (const source of ["https://ejemplo.org/x", "Ver ejemplo.org/x"]) {
+      assert.throws(() => parseCapa(FILE, SOURCE.replace("MTV News, 1997", source)), /no puede llevar un enlace/);
+    }
+  });
+
   test("avisa de colores, enlaces y nombres de archivo que no valen", () => {
     assert.throws(() => parseCapa(FILE, SOURCE.replace("#120E14", "negro")), /piel\.fondo/);
-    assert.throws(() => parseCapa(FILE, SOURCE.replace("https://archive.org", "javascript:x")), /https/);
+    assert.throws(() => parseCapa(FILE, SOURCE.replace("https://www.tiktok.com", "http://www.tiktok.com")), /https/);
     assert.throws(() => parseCapa("1-Tricky.md", SOURCE), /NNN-artista-cancion/);
   });
 

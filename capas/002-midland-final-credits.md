@@ -12,16 +12,11 @@ piel:
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7717761945000004886
 youtube: https://www.youtube.com/shorts/jRGj5DaEEGo
 fuentes:
-  - texto: "Attack Magazine, análisis de «Final Credits»"
-    url: https://www.attackmagazine.com/technique/the-breakdown/midland-final-credits/
-  - texto: Mixmag, entrevista a Midland, 2016
-    url: https://mixmag.net/feature/midland-make-your-transition
-  - texto: Wunderground, Midland habla del sample
-    url: https://wundergroundmusic.com/basically-just-left-way-midland-discusses-final-credits-sample/
-  - texto: Midland, Essential Mix, BBC Radio 1, 20/02/2016
-    url: https://archive.org/details/2016-02-20-midland-essential-mix
-  - texto: Soul Train, 1971
-    url: https://archive.org/details/soul-train-season-1-episodes-1-7-and-10-nhk-airing
+  - "Attack Magazine, análisis de «Final Credits»"
+  - Mixmag, entrevista a Midland, 2016
+  - Wunderground, Midland habla del sample
+  - Midland, Essential Mix, BBC Radio 1, 20/02/2016
+  - Soul Train, 1971
 ---
 
 «Final Credits» suena a final de noche, pero no se apaga.

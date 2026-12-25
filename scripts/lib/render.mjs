@@ -16,8 +16,6 @@ export const embedUrl = ({ youtube, tiktok }) =>
     ? `https://www.youtube-nocookie.com/embed/${youtube.id}?autoplay=1&playsinline=1&rel=0`
     : `https://www.tiktok.com/player/v1/${tiktok.id}?autoplay=1&rel=0`;
 
-const renderSource = ({ text, url }) => `<li>${url ? externalLink(url, text) : escapeHtml(text)}</li>`;
-
 const renderStep = (capa, text) => (capa ? `<a href="#capa-${capa.id}">${text}: ${escapeHtml(capa.artist)}</a>` : "");
 
 function renderCapa(capa, index, capas) {
@@ -49,7 +47,7 @@ ${capa.story.map((paragraph) => `        <p>${escapeHtml(paragraph)}</p>`).join(
       <details>
         <summary>Fuentes</summary>
         <ul>
-${capa.sources.map((source) => `          ${renderSource(source)}`).join("\n")}
+${capa.sources.map((source) => `          <li>${escapeHtml(source)}</li>`).join("\n")}
         </ul>
       </details>
       <p class="enlaces capa__pasos">${renderStep(capas[index - 1], "Capa anterior")}${renderStep(capas[index + 1], "Capa siguiente")}</p>
