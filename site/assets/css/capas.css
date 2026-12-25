@@ -1,0 +1,38 @@
+/* Generado por scripts/build.mjs desde capas/*.md. No editar a mano. */
+
+#capa-001 {
+  --fondo: #120e14;
+  --texto: #e9e1da;
+  --acento: #c23a60;
+  --secundario: #4e6e78;
+}
+#capa-002 {
+  --fondo: #14111e;
+  --texto: #f3ece4;
+  --acento: #ff9e6b;
+  --secundario: #5b63b7;
+}
+#capa-003 {
+  --fondo: #0e0e0e;
+  --texto: #ecebe4;
+  --acento: #ff3b1f;
+  --secundario: #8e9399;
+}
+#capa-004 {
+  --fondo: #0d1424;
+  --texto: #e8ecf4;
+  --acento: #b9a6ff;
+  --secundario: #2f6f8f;
+}
+#capa-005 {
+  --fondo: #2a1a12;
+  --texto: #f1e4cc;
+  --acento: #b5452a;
+  --secundario: #d9b26f;
+}
+#capa-006 {
+  --fondo: #0b1413;
+  --texto: #eef0ea;
+  --acento: #ff3e78;
+  --secundario: #40c4aa;
+}

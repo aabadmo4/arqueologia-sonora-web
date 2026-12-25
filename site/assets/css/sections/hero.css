@@ -1,0 +1,30 @@
+/* Cabecera: el símbolo sobre el horizonte y el nombre. */
+
+.hero {
+  padding: clamp(28px, 5vw, 60px) var(--margen) 40px;
+  overflow: hidden;
+  text-align: center;
+}
+.hero svg {
+  width: min(70vw, 400px);
+  margin: auto;
+  overflow: visible; /* el horizonte y los estratos llegan a los bordes de la pantalla */
+}
+.hero h1 {
+  position: relative;
+  margin-top: 0.22em;
+  font: 400 clamp(54px, 13vw, 150px) / 0.95 var(--cartel);
+  text-transform: uppercase;
+}
+.hero h1 i {
+  display: block;
+  color: var(--oxido);
+  font: italic 1em/0.8 var(--voz);
+  text-transform: none;
+}
+.hero p {
+  margin-inline: auto;
+}
+.hero .entradilla {
+  margin: 36px auto 6px;
+}

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; frame-src https://www.tiktok.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<title>Arqueología Sonora</title>
+<meta name="description" content="Excavamos canciones. Microdocumentales de música de un minuto, con sus fuentes.">
+<link rel="canonical" href="https://aabadmo4.github.io/arqueologia-sonora-web/">
+<meta name="theme-color" content="#15120f">
+<link rel="icon" href="assets/img/icono.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Arqueología Sonora">
+<meta property="og:title" content="Arqueología Sonora">
+<meta property="og:description" content="Excavamos canciones. Microdocumentales de música de un minuto.">
+<meta property="og:url" content="https://aabadmo4.github.io/arqueologia-sonora-web/">
+<meta property="og:image" content="https://aabadmo4.github.io/arqueologia-sonora-web/assets/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arqueología Sonora. Excavamos canciones.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/sections/hero.css">
+<link rel="stylesheet" href="assets/css/sections/nav.css">
+<link rel="stylesheet" href="assets/css/sections/capa.css">
+<link rel="stylesheet" href="assets/css/sections/portadas.css">
+<link rel="stylesheet" href="assets/css/sections/proyecto.css">
+<link rel="stylesheet" href="assets/css/sections/redes.css">
+<link rel="stylesheet" href="assets/css/capas.css">
+<script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+<a class="saltar" href="#ver">Saltar al contenido</a>
+
+<!-- Dibujos que se repiten; se colocan con <use>. -->
+<svg class="dibujos" width="0" height="0" aria-hidden="true">
+  <defs>
+    <clipPath id="recorte-surcos"><rect width="200" height="100"/></clipPath>
+    <clipPath id="recorte-estratos"><circle cx="100" cy="100" r="86"/></clipPath>
+    <symbol id="simbolo" viewBox="-6 6 212 188">
+      <g fill="none" stroke="currentColor">
+        <circle cx="100" cy="100" r="92" stroke-width="6"/>
+        <g clip-path="url(#recorte-surcos)">
+          <circle cx="100" cy="100" r="80" stroke-width="3"/>
+          <circle cx="100" cy="100" r="70" stroke-width="5"/>
+          <circle cx="100" cy="100" r="60" stroke-width="2.5"/>
+          <circle cx="100" cy="100" r="51" stroke-width="4"/>
+          <circle cx="100" cy="100" r="42" stroke-width="2.5"/>
+        </g>
+      </g>
+      <g clip-path="url(#recorte-estratos)" fill="currentColor">
+        <path d="M0 104h200v4H0zM0 114h200v7H0zM0 126h200v2H0zM0 133h200v9H0zM0 155h200v11H0zM0 171h200v3H0zM0 179h200v21H0z"/>
+        <path d="M0 148.5H200" stroke="currentColor" stroke-width="3" stroke-dasharray="7 5"/>
+      </g>
+      <path d="M-6 97h212v6H-6z" fill="currentColor"/>
+      <circle class="simbolo__galleta" cx="100" cy="100" r="24"/>
+      <circle class="simbolo__agujero" cx="100" cy="100" r="5"/>
+    </symbol>
+    <symbol id="icono-ver" viewBox="0 0 84 84">
+      <circle cx="42" cy="42" r="42" fill="#efe7d6"/>
+      <path d="M33 25v34l28-17z" fill="#15120f"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <svg viewBox="-6 6 212 188" aria-hidden="true">
+    <path d="M-2000 97H2200v6H-2000z" fill="#efe7d6"/>
+    <path d="M-2000 114H2200v7H-2000zM-2000 133H2200v9H-2000zM-2000 155H2200v11H-2000zM-2000 179H2200v14H-2000z" fill="#efe7d6" opacity=".16"/>
+    <circle cx="100" cy="100" r="95" fill="#15120f"/>
+    <use href="#simbolo" x="-6" y="6" width="212" height="188"/>
+  </svg>
+  <h1>Arqueología<i>sonora</i></h1>
+  <p class="entradilla">Excavamos canciones.</p>
+  <p>Microdocumentales de música de un minuto. Cada canción es una capa.</p>
+</header>
+
+<nav class="nav" aria-label="Secciones">
+  <a href="#ver">Ver</a>
+  <a href="#capas">Capas</a>
+  <a href="#idea">El proyecto</a>
+  <a href="#seguir">Seguir</a>
+</nav>
+
+<main>
+  <section id="ver" aria-label="Capa elegida">
+    <!-- capas:start -->
+    <article class="capa" id="capa-001" aria-labelledby="artista-001">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.youtube.com/shorts/gdf6VCaC-KQ" data-reproductor="https://www.youtube-nocookie.com/embed/gdf6VCaC-KQ?autoplay=1&amp;playsinline=1&amp;rel=0" aria-label="Ver Tricky, «Sex Drive»">
+            <img src="assets/img/capas/001.jpg" alt="" width="720" height="1280" loading="lazy">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 001 · Trip-hop</p>
+          <h2 id="artista-001" tabindex="-1">Tricky</h2>
+          <p class="capa__cancion">Sex Drive</p>
+          <p class="capa__ficha">Hallazgo · 11/11/1996 · Island</p>
+          <div class="lectura">
+            <p>«Sex Drive» suena incómoda. Y esa era la idea.</p>
+            <p>Tricky es Adrian Thaws, de Knowle West, un barrio obrero de Bristol. Le llamaron padre del trip-hop y lo odió, así que grabó en Jamaica un disco áspero, casi punk.</p>
+            <p>Lo que más me fascina: decía que escribía como una mujer, que era el talento de su madre, Maxine Quaye, que murió cuando él tenía cuatro años. Por eso necesitaba una voz femenina: Martina Topley-Bird.</p>
+            <p>A veces la canción incómoda es la mejor puerta. Escúchala entera.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.youtube.com/shorts/gdf6VCaC-KQ" target="_blank" rel="noopener">Ver en YouTube</a><a href="https://www.tiktok.com/@arqueologia_sonora/video/7717748312673094935" target="_blank" rel="noopener">Ver en TikTok</a><a href="https://www.instagram.com/reel/DhGaBZ3IMcK/" target="_blank" rel="noopener">Ver en Instagram</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://archive.org/details/MTV-1-21-97-WOC" target="_blank" rel="noopener">MTV News, reportaje sobre Tricky, 1997</a></li>
+              <li><a href="https://archive.org/details/amp-redux-122-126" target="_blank" rel="noopener">«Makes Me Wanna Die», videoclip</a></li>
+              <li><a href="https://archive.org/details/trickyvideo_201912" target="_blank" rel="noopener">«Hell Is Round the Corner», videoclip, 1995</a></li>
+              <li><a href="https://archive.org/details/in-shot-20250607-134139057" target="_blank" rel="noopener">«Black Steel», emisión de MTV</a></li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-002">Capa siguiente: Midland</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="capa" id="capa-002" aria-labelledby="artista-002">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.tiktok.com/@arqueologia_sonora/video/7717761945000004886" data-reproductor="https://www.tiktok.com/player/v1/7717761945000004886?autoplay=1&amp;rel=0" aria-label="Ver Midland, «Final Credits»">
+            <img src="assets/img/capas/002.jpg" alt="" width="720" height="1280" loading="lazy">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 002 · House</p>
+          <h2 id="artista-002" tabindex="-1">Midland</h2>
+          <p class="capa__cancion">Final Credits</p>
+          <p class="capa__ficha">Hallazgo · 2016 · Regraded</p>
+          <div class="lectura">
+            <p>«Final Credits» suena a final de noche, pero no se apaga.</p>
+            <p>Debajo hay dos capas. La base sale de la intro de «Rockin-Poppin Full Tilting», un single casi olvidado de Lee Alfred, de 1980. La voz es de Gladys Knight &amp; the Pips en «Neither One of Us», de 1972.</p>
+            <p>Una canción sobre no saber despedirse, convertida en himno de cierre de pista.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.tiktok.com/@arqueologia_sonora/video/7717761945000004886" target="_blank" rel="noopener">Ver en TikTok</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://www.attackmagazine.com/technique/the-breakdown/midland-final-credits/" target="_blank" rel="noopener">Attack Magazine, análisis de «Final Credits»</a></li>
+              <li><a href="https://mixmag.net/feature/midland-make-your-transition" target="_blank" rel="noopener">Mixmag, entrevista a Midland, 2016</a></li>
+              <li><a href="https://wundergroundmusic.com/basically-just-left-way-midland-discusses-final-credits-sample/" target="_blank" rel="noopener">Wunderground, Midland habla del sample</a></li>
+              <li><a href="https://archive.org/details/2016-02-20-midland-essential-mix" target="_blank" rel="noopener">Midland, Essential Mix, BBC Radio 1, 20/02/2016</a></li>
+              <li><a href="https://archive.org/details/soul-train-season-1-episodes-1-7-and-10-nhk-airing" target="_blank" rel="noopener">Soul Train, 1971</a></li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-001">Capa anterior: Tricky</a><a href="#capa-003">Capa siguiente: Liaisons Dangereuses</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="capa" id="capa-003" aria-labelledby="artista-003">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.tiktok.com/@arqueologia_sonora/video/7718047749228203286" data-reproductor="https://www.tiktok.com/player/v1/7718047749228203286?autoplay=1&amp;rel=0" aria-label="Ver Liaisons Dangereuses, «Los Niños del Parque»">
+            <img src="assets/img/capas/003.jpg" alt="" width="720" height="1280" loading="lazy">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 003 · Electro / EBM</p>
+          <h2 id="artista-003" tabindex="-1">Liaisons Dangereuses</h2>
+          <p class="capa__cancion">Los Niños del Parque</p>
+          <p class="capa__ficha">Hallazgo · 1981 · Düsseldorf</p>
+          <div class="lectura">
+            <p>¿Hortera? ¿Joya? ¿Culto? «Los Niños del Parque» sigue sin dejarse clasificar.</p>
+            <p>Eran tres: Beate Bartel, de Mania D., Chrislo Haas, de D.A.F., y la voz de Krishna Goineau, un chaval de dieciséis años que Beate conocía de España. Lo mezclaron en el estudio de Conny Plank.</p>
+            <p>El truco está en el secuenciador: 24 pasos. Por eso el ritmo cojea, y engancha.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.tiktok.com/@arqueologia_sonora/video/7718047749228203286" target="_blank" rel="noopener">Ver en TikTok</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://www.soundonsound.com/music-business/korg-ms-series" target="_blank" rel="noopener">Sound On Sound, la serie MS de Korg y el SQ-10</a></li>
+              <li><a href="https://www.electronicbeats.net/gudrun-gut-beate-bartel-on-mania-d-berlin-experiment-vol-5" target="_blank" rel="noopener">Electronic Beats, Gudrun Gut y Beate Bartel sobre Mania D.</a></li>
+              <li><a href="https://archive.org/details/3sat-230828_neue_deutsche_welle_die_pioniere_sbpug" target="_blank" rel="noopener">3sat, documental sobre la Neue Deutsche Welle</a></li>
+              <li><a href="https://archive.org/details/Conny-Plank_Mein-Vater-der-Klangvisionaer_ARTE_2017" target="_blank" rel="noopener">ARTE, documental sobre Conny Plank, 2017</a></li>
+              <li><a href="https://liaisonsdangereuses.bandcamp.com/album/liaisons-dangereuses" target="_blank" rel="noopener">Liaisons Dangereuses en Bandcamp</a></li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-002">Capa anterior: Midland</a><a href="#capa-004">Capa siguiente: The Starseeds</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="capa" id="capa-004" aria-labelledby="artista-004">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.tiktok.com/@arqueologia_sonora/video/7718842599330647318" data-reproductor="https://www.tiktok.com/player/v1/7718842599330647318?autoplay=1&amp;rel=0" aria-label="Ver The Starseeds, «Parallel Life»">
+            <img src="assets/img/capas/004.jpg" alt="" width="720" height="1280" loading="lazy">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 004 · Downtempo</p>
+          <h2 id="artista-004" tabindex="-1">The Starseeds</h2>
+          <p class="capa__cancion">Parallel Life</p>
+          <p class="capa__ficha">Hallazgo · 1997 · Millennium Records</p>
+          <div class="lectura">
+            <p>Hay discos que se apagan y casi treinta años después vuelven a sonar.</p>
+            <p>The Starseeds eran Regina Dannhof y Alex McGowan, una pareja en Londres. En 1995, el sello Waveform abrió su recopilatorio «Two A.D.» con un tema suyo. En 1997 llegó el disco, en un sello pequeño.</p>
+            <p>No se quedó ahí: en 2013 entró en un recopilatorio de Café del Mar, en 2025 sonaba en la radio londinense NTS y en 2026 Regina lo ha reeditado.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.tiktok.com/@arqueologia_sonora/video/7718842599330647318" target="_blank" rel="noopener">Ver en TikTok</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://thestarseeds.net" target="_blank" rel="noopener">Web oficial de The Starseeds</a></li>
+              <li><a href="https://archive.org/details/moonlapse" target="_blank" rel="noopener">Imagen de la luna: Johann Mynhardt, CC0</a></li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-003">Capa anterior: Liaisons Dangereuses</a><a href="#capa-005">Capa siguiente: Los Lachos</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="capa" id="capa-005" aria-labelledby="artista-005">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.tiktok.com/@arqueologia_sonora/video/7719639814986927382" data-reproductor="https://www.tiktok.com/player/v1/7719639814986927382?autoplay=1&amp;rel=0" aria-label="Ver Los Lachos, «Yeke Yeke»">
+            <img src="assets/img/capas/005.jpg" alt="" width="720" height="1280" loading="lazy">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 005 · Rumba</p>
+          <h2 id="artista-005" tabindex="-1">Los Lachos</h2>
+          <p class="capa__cancion">Yeke Yeke</p>
+          <p class="capa__ficha">Hallazgo · 1989 · Divucsa</p>
+          <div class="lectura">
+            <p>¿Rumba gitana o música de Guinea? Las dos cosas.</p>
+            <p>Los Lachos eran los hermanos Antonio y Paco Gabarre. En 1989 grabaron «Yeke Yeke» con palmas, guitarra rumbera y una letra nueva en castellano: «libre como el viento… como la marea».</p>
+            <p>El estribillo venía de Mory Kanté, hijo de griots. Su «Yé ké yé ké», de 1987, fue número uno en media Europa y se considera el primer single africano en pasar del millón de copias.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.tiktok.com/@arqueologia_sonora/video/7719639814986927382" target="_blank" rel="noopener">Ver en TikTok</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://archive.org/details/mv_Mory_Kante_Yeke_Yeke" target="_blank" rel="noopener">Mory Kanté, videoclip de «Yé ké yé ké»</a></li>
+              <li><a href="https://archive.org/details/youtube-oGwuFdiDGiA" target="_blank" rel="noopener">Mory Kanté, entrevista en TV5Monde, Argel, 2009</a></li>
+              <li><a href="https://archive.org/details/youtube-p99b5_ptyBg" target="_blank" rel="noopener">Mory Kanté, entrevista en TV5Monde, París, 2012</a></li>
+              <li>Portadas de Los Lachos: Deezer</li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-004">Capa anterior: The Starseeds</a><a href="#capa-006">Capa siguiente: Björk</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="capa es-activa" id="capa-006" aria-labelledby="artista-006">
+      <div class="capa__interior">
+        <div class="video">
+          <a class="video__abrir" href="https://www.tiktok.com/@arqueologia_sonora/video/7720713193386937622" data-reproductor="https://www.tiktok.com/player/v1/7720713193386937622?autoplay=1&amp;rel=0" aria-label="Ver Björk, «Declare Independence»">
+            <img src="assets/img/capas/006.jpg" alt="" width="720" height="1280">
+            <svg viewBox="0 0 84 84" aria-hidden="true"><use href="#icono-ver"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="capa__dato">Capa 006, la última · Art pop</p>
+          <h2 id="artista-006" tabindex="-1">Björk</h2>
+          <p class="capa__cancion">Declare Independence</p>
+          <p class="capa__ficha">Hallazgo · 2007 · One Little Indian</p>
+          <div class="lectura">
+            <p>Esta canción enfadó a un gobierno entero.</p>
+            <p>Es una base de Mark Bell, metales y una orden. Björk es de Islandia, que se independizó de Dinamarca en 1944, y la dedicó a las islas Feroe y a Groenlandia, que siguen en el reino danés.</p>
+            <p>En Shanghái, en 2008, la terminó gritando «¡Tíbet!». El Ministerio de Cultura chino la criticó y endureció las normas para artistas extranjeros.</p>
+          </div>
+          <p class="enlaces"><a href="https://www.tiktok.com/@arqueologia_sonora/video/7720713193386937622" target="_blank" rel="noopener">Ver en TikTok</a></p>
+          <details>
+            <summary>Fuentes</summary>
+            <ul>
+              <li><a href="https://en.wikipedia.org/wiki/Declare_Independence" target="_blank" rel="noopener">Wikipedia, «Declare Independence»</a></li>
+              <li><a href="https://archive.org/details/vts-02-2_202601" target="_blank" rel="noopener">Voltaïc, videoclip de Michel Gondry y cómo se hizo</a></li>
+              <li><a href="https://archive.org/details/insidebjork" target="_blank" rel="noopener">«Inside Björk», documental, 2003</a></li>
+              <li><a href="https://archive.org/details/bjorkreadsnativitystoryonruvtelevision1976" target="_blank" rel="noopener">Björk en la televisión islandesa, 1976</a></li>
+              <li><a href="https://archive.org/details/bjorktalkingabouthertv" target="_blank" rel="noopener">Björk habla de su tele</a></li>
+            </ul>
+          </details>
+          <p class="enlaces capa__pasos"><a href="#capa-005">Capa anterior: Los Lachos</a></p>
+        </div>
+      </div>
+    </article>
+    <!-- capas:end -->
+  </section>
+
+  <section class="bloque bloque--claro" id="capas" aria-labelledby="capas-titulo">
+    <h2 id="capas-titulo">Todas las capas</h2>
+    <p class="entradilla">Toca una y empieza a excavar.</p>
+    <div class="portadas" id="portadas">
+      <!-- portadas:start -->
+      <a href="#capa-006" aria-current="true">
+        <img src="assets/img/capas/006.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>Björk</b>
+        <span>Declare Independence, 2007</span>
+      </a>
+      <a href="#capa-005">
+        <img src="assets/img/capas/005.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>Los Lachos</b>
+        <span>Yeke Yeke, 1989</span>
+      </a>
+      <a href="#capa-004">
+        <img src="assets/img/capas/004.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>The Starseeds</b>
+        <span>Parallel Life, 1997</span>
+      </a>
+      <a href="#capa-003">
+        <img src="assets/img/capas/003.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>Liaisons Dangereuses</b>
+        <span>Los Niños del Parque, 1981</span>
+      </a>
+      <a href="#capa-002">
+        <img src="assets/img/capas/002.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>Midland</b>
+        <span>Final Credits, 2016</span>
+      </a>
+      <a href="#capa-001">
+        <img src="assets/img/capas/001.jpg" alt="" width="720" height="1280" loading="lazy">
+        <b>Tricky</b>
+        <span>Sex Drive, 1996</span>
+      </a>
+      <!-- portadas:end -->
+    </div>
+  </section>
+
+  <section class="bloque" id="idea" aria-labelledby="idea-titulo">
+    <h2 id="idea-titulo">Cada canción es un yacimiento</h2>
+    <p class="entradilla">Arriba suena el disco. Debajo están la ciudad, la época y la gente que lo hicieron posible.</p>
+    <div class="proyecto">
+      <svg class="esquema" viewBox="0 0 640 470" role="img" aria-label="El símbolo explicado: surcos arriba, horizonte, galleta en el centro y estratos debajo">
+        <use href="#simbolo" x="0" y="50" width="400" height="355"/>
+        <path d="M330 110H425M390 227H425M245 245 425 317M345 372H425" stroke="currentColor" stroke-width="2.5"/>
+        <g fill="currentColor">
+          <text x="435" y="118">Surcos:</text>
+          <text x="435" y="148">lo que suena</text>
+          <text x="435" y="212">Horizonte:</text>
+          <text x="435" y="242">la excavación</text>
+          <text x="435" y="306">Galleta:</text>
+          <text x="435" y="336">el hallazgo</text>
+          <text x="435" y="384">Estratos:</text>
+          <text x="435" y="414">la historia</text>
+        </g>
+      </svg>
+      <div class="lectura">
+        <h3>De dónde sale la música</h3>
+        <p>La mayoría de las canciones salen del gusto del creador de este proyecto: la música que escucha, la que le gusta y la que querría tener en disco, en su estantería.</p>
+        <h3>Cómo se excava</h3>
+        <p>Cada vídeo parte de un sonido concreto y cuenta dos o tres cosas, no una biografía. Primero se busca material real: videoclips, directos, entrevistas y portadas. Lo que no se puede confirmar no se afirma, y cada capa enseña sus fuentes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque bloque--claro" id="seguir" aria-labelledby="seguir-titulo">
+    <h2 id="seguir-titulo">Sigue excavando</h2>
+    <p class="entradilla">Las capas nuevas salen primero en redes.</p>
+    <div class="redes">
+      <a href="https://www.tiktok.com/@arqueologia_sonora" target="_blank" rel="noopener">TikTok <small>@arqueologia_sonora</small></a>
+      <a href="https://www.instagram.com/arqueologia.sonora/" target="_blank" rel="noopener">Instagram <small>@arqueologia.sonora</small></a>
+      <a href="https://www.youtube.com/@arqueologia.sonora" target="_blank" rel="noopener">YouTube <small>@arqueologia.sonora</small></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><b>Arqueología Sonora.</b> <i>Seguimos cavando.</i></p>
+  <p>La música y las imágenes de archivo pertenecen a sus titulares. Aparecen en fragmentos breves, con fines de divulgación, y con su procedencia citada en cada capa.</p>
+  <p>© 2026 Arqueología Sonora. Un proyecto de <b>TechECS_EU</b></p>
+</footer>
+</body>
+</html>

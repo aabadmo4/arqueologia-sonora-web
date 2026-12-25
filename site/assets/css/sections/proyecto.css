@@ -1,0 +1,11 @@
+/* El proyecto: el símbolo explicado y de dónde sale la música. */
+
+.proyecto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+  gap: 28px clamp(24px, 5vw, 72px);
+  align-items: center;
+}
+.esquema text {
+  font: 26px var(--archivo);
+}

@@ -1,0 +1,22 @@
+/* Navegación fija. */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 4px;
+  padding: 0 max(5vw, 8px);
+  overflow-x: auto;
+  background: var(--tierra);
+  border-block: 2px solid var(--hueso);
+}
+.nav a {
+  flex: none;
+  padding: 12px 10px;
+  font-size: 15px;
+  text-decoration: none;
+}
+.nav a:hover {
+  color: var(--ambar);
+}

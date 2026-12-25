@@ -1,0 +1,51 @@
+/* Piezas que se usan en más de una sección. */
+
+.bloque {
+  padding: var(--aire) var(--margen);
+}
+.bloque > * {
+  max-width: var(--ancho);
+  margin-inline: auto;
+}
+.bloque--claro {
+  background: var(--hueso);
+  color: var(--tierra);
+}
+.bloque--claro :focus-visible {
+  outline-color: var(--tierra);
+}
+
+.entradilla {
+  margin: 14px auto 36px;
+  font: italic clamp(23px, 3.4vw, 34px) / 1.25 var(--voz);
+  text-wrap: pretty;
+}
+
+.lectura p {
+  max-width: 56ch;
+  font: 21px/1.45 var(--voz);
+}
+.lectura h3:not(:first-child) {
+  margin-top: 30px;
+}
+
+.enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  max-width: none;
+}
+.enlaces a {
+  padding: 10px 0;
+}
+
+/* Símbolo de la marca: el agujero de la galleta toma el color del fondo. */
+.simbolo__galleta {
+  fill: var(--oxido);
+}
+.simbolo__agujero {
+  fill: var(--tierra);
+}
+.dibujos {
+  position: absolute;
+}
