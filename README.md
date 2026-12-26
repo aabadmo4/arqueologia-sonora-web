@@ -31,7 +31,7 @@ tests/                        tests automáticos (node:test)
 .github/workflows/deploy.yml  tests + build + publicación de site/ en cada push a main
 .github/workflows/tests.yml   tests en cada pull request
 site/                         ← la web publicada
-  index.html · 404.html
+  index.html · 404.html · sitemap.xml
   assets/
     css/                      se cargan en este orden desde index.html
       tokens.css              paleta, tipografías y medidas
