@@ -12,19 +12,20 @@ El único paso de build genera las capas desde archivos Markdown.
 1. Copia `capas/_plantilla.md` como `capas/NNN-artista-cancion.md` y rellena la cabecera y la historia.
    El vídeo es el enlace de TikTok o de YouTube, tal cual se copia. Si están los dos, la web usa el de YouTube.
 2. Guarda la portada (720 × 1280) en `site/assets/img/capas/NNN.jpg`.
-3. Ejecuta `npm run build` y `npm test`, y haz commit. Al llegar a `main`, la web se publica sola.
+3. Si es de una serie, pon su nombre en `serie:`. Las series y su descripción están en `capas/_series.yml`.
+4. Ejecuta `npm run build` y `npm test`, y haz commit. Al llegar a `main`, la web se publica sola.
 
 La capa con el número más alto es la que se ve al entrar. No edites a mano lo que hay entre
-`<!-- capas:start -->` y `<!-- capas:end -->` (ni entre las marcas `portadas`), ni `capas.css`: se sobrescriben.
+`<!-- capas:start -->` y `<!-- capas:end -->` (ni entre las marcas `portadas` y `series`), ni `capas.css`: se sobrescriben.
 
 ## Estructura
 
 La raíz guarda el contenido y las herramientas. Lo que se publica está entero en `site/`.
 
 ```
-capas/                        un .md por capa (_plantilla.md como modelo)
+capas/                        un .md por capa (_plantilla.md como modelo) y las series (_series.yml)
 scripts/build.mjs             genera las capas en site/index.html y site/assets/css/capas.css
-scripts/lib/capas.mjs         leer y validar las capas, sin efectos
+scripts/lib/capas.mjs         leer y validar las capas y las series, sin efectos
 scripts/lib/render.mjs        generar su HTML y su CSS, sin efectos
 tests/                        tests automáticos (node:test)
 .github/workflows/deploy.yml  tests + build + publicación de site/ en cada push a main

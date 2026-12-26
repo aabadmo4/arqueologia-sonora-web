@@ -4,8 +4,8 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { describe, test } from "node:test";
-import { parseCapa, readCapas } from "../scripts/lib/capas.mjs";
-import { embedUrl, injectBetween, renderCapas, renderCovers, renderPage, renderSkins } from "../scripts/lib/render.mjs";
+import { parseCapa, parseSeries, readCapas, readSeries } from "../scripts/lib/capas.mjs";
+import { embedUrl, injectBetween, renderCapas, renderCovers, renderPage, renderSeries, renderSkins } from "../scripts/lib/render.mjs";
 
 const path = (relative) => fileURLToPath(new URL(`../${relative}`, import.meta.url));
 const read = (relative) => readFile(path(relative), "utf8");
@@ -72,6 +72,31 @@ describe("lectura de una capa", () => {
   });
 });
 
+describe("series", () => {
+  const series = parseSeries("_series.yml", "- nombre: Después de 40 años\n  idea: Discos <b>tardíos</b>.\n");
+  const capa = parseCapa(FILE, SOURCE.replace("tiktok:", "serie: Después de 40 años\ntiktok:"));
+
+  test("saca el ancla del nombre y avisa si falta la idea", () => {
+    assert.equal(series[0].id, "serie-despues-de-40-anos");
+    assert.throws(() => parseSeries("_series.yml", "- nombre: Sin idea"), /falta «idea»/);
+  });
+
+  test("la capa enlaza a su serie, y la serie a sus capas", () => {
+    assert.match(renderCapas([capa], series), /Serie: <a href="#serie-despues-de-40-anos">/);
+    const html = renderSeries([{ ...series[0], capas: [capa] }]);
+    assert.match(html, /href="#capa-001"/);
+    assert.match(html, /&lt;b&gt;tardíos/);
+  });
+
+  test("una serie sin capas publicadas lo dice", () => {
+    assert.match(renderSeries([{ ...series[0], capas: [] }]), /próximamente/);
+  });
+
+  test("avisa si la capa es de una serie que no existe", async () => {
+    await assert.rejects(readSeries(path("capas"), [capa]), /«Después de 40 años» no está en _series\.yml/);
+  });
+});
+
 describe("HTML generado", () => {
   const first = parseCapa(FILE, SOURCE);
   const second = parseCapa("002-midland-final-credits.md", SOURCE.replace("Tricky", "Midland & Co"));
@@ -119,8 +144,9 @@ describe("capas reales", () => {
 
   test("la web está al día con capas/ (si falla: npm run build)", async () => {
     const capas = await readCapas(path("capas"));
+    const series = await readSeries(path("capas"), capas);
     const html = await read("site/index.html");
-    assert.equal(renderPage(html, capas), html);
+    assert.equal(renderPage(html, capas, series), html);
     assert.equal(renderSkins(capas), await read("site/assets/css/capas.css"));
   });
 

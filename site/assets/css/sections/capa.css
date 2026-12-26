@@ -35,6 +35,13 @@
   border: 2px solid var(--acento);
   font-size: 14px;
 }
+.capa__serie {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+.capa__serie a {
+  font-weight: 700;
+}
 .capa__pasos {
   row-gap: 4px;
   margin: 20px 0 0;

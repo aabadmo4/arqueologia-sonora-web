@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="assets/css/sections/nav.css">
 <link rel="stylesheet" href="assets/css/sections/capa.css">
 <link rel="stylesheet" href="assets/css/sections/portadas.css">
+<link rel="stylesheet" href="assets/css/sections/series.css">
 <link rel="stylesheet" href="assets/css/sections/proyecto.css">
 <link rel="stylesheet" href="assets/css/sections/redes.css">
 <link rel="stylesheet" href="assets/css/capas.css">
@@ -84,7 +85,8 @@
 <nav class="nav" aria-label="Secciones">
   <a href="#ver">Ver</a>
   <a href="#capas">Capas</a>
-  <a href="#idea">El proyecto</a>
+  <a href="#series">Series</a>
+  <a href="#idea">Proyecto</a>
   <a href="#seguir">Seguir</a>
 </nav>
 
@@ -137,6 +139,7 @@
           <h2 id="artista-002" tabindex="-1">Midland</h2>
           <p class="capa__cancion">Final Credits</p>
           <p class="capa__ficha">Hallazgo · 2016 · Regraded</p>
+          <p class="capa__serie">Serie: <a href="#serie-el-sample-original">El sample original</a></p>
           <div class="lectura">
             <p>«Final Credits» suena a final de noche, pero no se apaga.</p>
             <p>Debajo hay dos capas. La base sale de la intro de «Rockin-Poppin Full Tilting», un single casi olvidado de Lee Alfred, de 1980. La voz es de Gladys Knight &amp; the Pips en «Neither One of Us», de 1972.</p>
@@ -327,7 +330,36 @@
     </div>
   </section>
 
-  <section class="bloque" id="idea" aria-labelledby="idea-titulo">
+  <section class="bloque" id="series" aria-labelledby="series-titulo">
+    <h2 id="series-titulo">Series</h2>
+    <p class="entradilla">Capas distintas que cuentan un mismo tipo de historia.</p>
+    <div class="series">
+      <!-- series:start -->
+      <article class="serie" id="serie-el-sample-original">
+        <h3>El sample original</h3>
+        <p class="serie__idea">De dónde sale un sonido que ya conoces.</p>
+        <ul>
+          <li><a href="#capa-002">
+            <img src="assets/img/capas/002.jpg" alt="" width="720" height="1280" loading="lazy">
+            <span><b>Midland</b> Final Credits, 2016</span>
+          </a></li>
+        </ul>
+      </article>
+      <article class="serie" id="serie-se-hizo-viral-40-anos-despues">
+        <h3>Se hizo viral 40 años después</h3>
+        <p class="serie__idea">Discos que explotaron décadas más tarde.</p>
+        <p class="serie__vacia">Primera capa, próximamente.</p>
+      </article>
+      <article class="serie" id="serie-la-historia-que-nadie-te-conto">
+        <h3>La historia que nadie te contó</h3>
+        <p class="serie__idea">Lo que hay enterrado detrás del tema.</p>
+        <p class="serie__vacia">Primera capa, próximamente.</p>
+      </article>
+      <!-- series:end -->
+    </div>
+  </section>
+
+  <section class="bloque bloque--claro" id="idea" aria-labelledby="idea-titulo">
     <h2 id="idea-titulo">Cada canción es un yacimiento</h2>
     <p class="entradilla">Arriba suena el disco. Debajo están la ciudad, la época y la gente que lo hicieron posible.</p>
     <div class="proyecto">
@@ -354,7 +386,7 @@
     </div>
   </section>
 
-  <section class="bloque bloque--claro" id="seguir" aria-labelledby="seguir-titulo">
+  <section class="bloque" id="seguir" aria-labelledby="seguir-titulo">
     <h2 id="seguir-titulo">Sigue excavando</h2>
     <p class="entradilla">Las capas nuevas salen primero en redes.</p>
     <div class="redes">

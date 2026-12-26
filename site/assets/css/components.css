@@ -8,6 +8,7 @@
   margin-inline: auto;
 }
 .bloque--claro {
+  --agujero: var(--hueso);
   background: var(--hueso);
   color: var(--tierra);
 }
@@ -44,7 +45,7 @@
   fill: var(--oxido);
 }
 .simbolo__agujero {
-  fill: var(--tierra);
+  fill: var(--agujero, var(--tierra));
 }
 .dibujos {
   position: absolute;

@@ -4,6 +4,7 @@ cancion: Final Credits
 anio: 2016
 genero: House
 hallazgo: 2016 · Regraded
+serie: El sample original
 piel:
   fondo: "#14111E"
   texto: "#F3ECE4"

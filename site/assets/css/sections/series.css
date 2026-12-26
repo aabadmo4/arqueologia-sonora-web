@@ -1,0 +1,53 @@
+/* Series: capas que cuentan un mismo tipo de historia. */
+
+.series {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 32px 24px;
+}
+.serie {
+  padding-top: 16px;
+  border-top: 2px solid var(--hueso);
+}
+.serie__idea {
+  font: 21px/1.35 var(--voz);
+}
+.serie ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.serie li {
+  margin: 0;
+}
+.serie li a {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 8px 0;
+  text-decoration: none;
+}
+.serie li img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.serie li b,
+.serie li span {
+  display: block;
+}
+.serie li b {
+  font: 400 22px/1.15 var(--cartel);
+}
+.serie li span {
+  font-size: 14px;
+}
+.serie li a:hover b {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+.serie__vacia {
+  font-size: 14px;
+}

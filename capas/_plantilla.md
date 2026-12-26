@@ -4,6 +4,8 @@ cancion: Título de la canción
 anio: 1996
 genero: Trip-hop
 hallazgo: 11/11/1996 · Sello
+# Solo si la capa es de una serie, con el nombre tal cual está en _series.yml.
+# serie: El sample original
 piel:
   fondo: "#15120F"
   texto: "#EFE7D6"

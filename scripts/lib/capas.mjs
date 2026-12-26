@@ -1,5 +1,5 @@
 /**
- * Lógica de las capas: leer y validar capas/*.md. No escribe nada.
+ * Lógica de las capas y sus series: leer y validar capas/. No escribe nada.
  * scripts/build.mjs la usa para generar la web y tests/ para probarla.
  */
 
@@ -79,6 +79,7 @@ export function parseCapa(file, source) {
     year: String(data.anio),
     genre: String(data.genero),
     find: String(data.hallazgo),
+    series: data.serie ? String(data.serie) : undefined,
     skin: toSkin(data.piel, file),
     tiktok,
     youtube,
@@ -86,6 +87,34 @@ export function parseCapa(file, source) {
     sources: toSources(data.fuentes, file),
     story,
   };
+}
+
+/** «El sample original» → «el-sample-original», para usarlo como ancla. */
+const toSlug = (text) =>
+  text
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export function parseSeries(file, source) {
+  const data = load(source, { schema: JSON_SCHEMA });
+  if (!Array.isArray(data) || !data.length) throw new Error(`${file}: tiene que ser una lista de series`);
+  return data.map((item, index) => {
+    required(item, ["nombre", "idea"], file, `en la serie n.º ${index + 1}`);
+    const name = String(item.nombre);
+    return { id: `serie-${toSlug(name)}`, name, idea: String(item.idea) };
+  });
+}
+
+/** Las series de capas/_series.yml, con sus capas publicadas. Una serie puede no tener ninguna todavía. */
+export async function readSeries(dir, capas) {
+  const file = "_series.yml";
+  const series = parseSeries(file, await readFile(join(dir, file), "utf8"));
+  const lost = capas.find((capa) => capa.series && !series.some(({ name }) => name === capa.series));
+  if (lost) throw new Error(`Capa ${lost.id}: la serie «${lost.series}» no está en ${file}`);
+  return series.map((item) => ({ ...item, capas: capas.filter((capa) => capa.series === item.name) }));
 }
 
 /** Todas las capas, de la primera a la última. Los archivos que empiezan por «_» no se publican. */

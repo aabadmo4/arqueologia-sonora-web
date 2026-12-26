@@ -1,0 +1,8 @@
+# Series: agrupan capas que cuentan un mismo tipo de historia. Se ven en este orden.
+# Una capa entra en una serie con «serie: Nombre de la serie» en su cabecera.
+- nombre: El sample original
+  idea: De dónde sale un sonido que ya conoces.
+- nombre: Se hizo viral 40 años después
+  idea: Discos que explotaron décadas más tarde.
+- nombre: La historia que nadie te contó
+  idea: Lo que hay enterrado detrás del tema.
