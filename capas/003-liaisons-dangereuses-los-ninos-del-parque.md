@@ -10,6 +10,7 @@ piel:
   acento: "#FF3B1F"
   secundario: "#8E9399"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7718047749228203286
+youtube: https://www.youtube.com/shorts/JAaFbpPCmSY
 fuentes:
   - Sound On Sound, la serie MS de Korg y el SQ-10
   - Electronic Beats, Gudrun Gut y Beate Bartel sobre Mania D.
