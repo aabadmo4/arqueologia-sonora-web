@@ -2,7 +2,7 @@
 
 Excavamos canciones. Microdocumentales de música de un minuto.
 
-🌐 https://aabadmo4.github.io/arqueologia-sonora-web/
+🌐 https://arqueologiasonora.techecs.eu/
 
 Sitio estático: HTML, CSS y módulos ES, sin dependencias en el navegador.
 El único paso de build genera las capas desde archivos Markdown.
@@ -62,7 +62,11 @@ Los tests comprueban que cada capa está completa, que sus colores se leen, que 
 
 GitHub Actions publica `site/` en cada push a `main`. Si falla un test, no se publica nada.
 
-Requisito, una sola vez: *Settings → Pages → Build and deployment → Source* = **GitHub Actions**.
+Requisitos, una sola vez:
+
+- *Settings → Pages → Build and deployment → Source* = **GitHub Actions**.
+- *Settings → Pages → Custom domain* = `arqueologiasonora.techecs.eu`, con un registro CNAME en el DNS
+  que apunte a `aabadmo4.github.io`.
 
 ## Vídeos y privacidad
 

@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { describe, test } from "node:test";
 
 const SITE = fileURLToPath(new URL("../site/", import.meta.url));
-const BASE = "/arqueologia-sonora-web/";
+const BASE = "/"; // la web está en la raíz de su dominio
 const read = (path) => readFile(join(SITE, path), "utf8");
 const exists = (path) => stat(path).then(() => true, () => false);
 
@@ -41,7 +41,7 @@ describe("recursos locales", () => {
   });
 
   test("la imagen al compartir existe donde dice og:image", async () => {
-    const url = (await read("index.html")).match(/property="og:image" content="https:\/\/[^/]+\/arqueologia-sonora-web\/([^"]+)"/)[1];
+    const url = (await read("index.html")).match(/property="og:image" content="https:\/\/[^/]+\/([^"]+)"/)[1];
     assert.ok(await exists(join(SITE, url)), url);
   });
 
