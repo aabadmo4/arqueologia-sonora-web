@@ -10,9 +10,13 @@ piel:
   acento: "#B9A6FF"
   secundario: "#2F6F8F"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7718842599330647318
+youtube: https://www.youtube.com/shorts/RLjfdi-CKn8
 fuentes:
   - Web oficial de The Starseeds
-  - "Imagen de la luna: Johann Mynhardt, CC0"
+  - "NTS Radio, ficha de The Starseeds"
+  - "MusicBrainz y Cover Art Archive, «Two A.D.»"
+  - "Coldcut, videoclip de «Timber»"
+  - "Puestas de sol en Ibiza y Café del Mar: vídeos de aficionado"
 ---
 
 Hay discos que se apagan y casi treinta años después vuelven a sonar.
