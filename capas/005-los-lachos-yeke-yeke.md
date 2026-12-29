@@ -10,6 +10,7 @@ piel:
   acento: "#B5452A"
   secundario: "#D9B26F"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7719639814986927382
+youtube: https://www.youtube.com/shorts/AM9nXX3zIjE
 fuentes:
   - "Mory Kanté, videoclip de «Yé ké yé ké»"
   - Mory Kanté, entrevista en TV5Monde, Argel, 2009
