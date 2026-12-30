@@ -10,6 +10,7 @@ piel:
   acento: "#FF3E78"
   secundario: "#40C4AA"
 tiktok: https://www.tiktok.com/@arqueologia_sonora/video/7720713193386937622
+youtube: https://www.youtube.com/shorts/2Xv7G_1bpWc
 fuentes:
   - "Wikipedia, «Declare Independence»"
   - Voltaïc, videoclip de Michel Gondry y cómo se hizo
